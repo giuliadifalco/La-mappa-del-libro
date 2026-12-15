@@ -1,0 +1,237 @@
+/* STILE GENERALE */
+@font-face {
+  font-family: 'General Sans';
+  src: url('fonts/GeneralSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'General Sans', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.5;
+  background-color: #EEF2F3;
+  color: #1A2420;
+}
+
+/* INTESTAZIONE */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background-color: #EEF2F3;
+}
+
+.logo { /* "La mappa del libro" */
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1A2420;
+}
+
+.menu { display: flex; gap: 30px; }
+
+.menu a { /* Voci "Home", "Generi", "Saghe" */
+  font-family: 'Playfair Display', serif;
+  text-decoration: none;
+  color: #1A2420;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.menu a.active { color: #A95C14; }
+
+/* BREADCRUMB */
+.breadcrumb {
+  max-width: 960px;
+  margin: 0 auto 24px;
+  padding: 0 24px;
+  font-size: 0.72rem;
+  color: #5A6660;
+}
+
+.breadcrumb a {
+  color: #A95C14;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.breadcrumb strong { color: #1A2420; font-weight: 700; }
+
+/* DETTAGLIO LIBRO */
+.libro-dettaglio { padding: 8px 24px 56px; }
+
+.libro-dettaglio-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 52px;
+}
+
+.libro-sidebar {
+  width: 145px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.libro-cover { /* Copertina "Uomini che odiano le donne" */
+  width: 145px;
+  height: 215px;
+  object-fit: cover;
+  display: block;
+}
+
+.libro-dati-img { /* Riquadro dati sotto copertina (banner-foto.jpg) */
+  width: 145px;
+  height: auto;
+  display: block;
+}
+
+.libro-info { max-width: 560px; }
+
+.libro-info h1 { /* Titolo "Uomini che odiano le donne" */
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.65rem;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.libro-autore { /* "di Stieg Larsson" */
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #486255;
+  margin-bottom: 14px;
+}
+
+.libro-info blockquote { /* Citazione in corsivo */
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+  color: #3E4A44;
+}
+
+.libro-trama { font-size: 0.8rem; line-height: 1.6; margin-bottom: 20px; } /* Trama */
+
+.tag-list { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.tag-pill { /* Pillole #Thriller, #Indagine, #Mistero, #Svezia */
+  background-color: #899F92;
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+/* ALTRI LIBRI DELLA SAGA */
+.saga-section { background-color: #FFFFFF; padding: 48px 24px 56px; }
+.saga-inner { max-width: 960px; margin: 0 auto; }
+
+.saga-section h2 { /* "Continua il viaggio: Altri libri della saga" */
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-bottom: 4px;
+}
+
+.saga-serie { /* "Serie Millennium" */
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 0.92rem;
+  margin-bottom: 24px;
+  color: #3E4A44;
+}
+
+.saga-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.saga-card { display: flex; flex-direction: column; max-width: 135px; }
+
+.saga-card img { /* Copertine libri della saga */
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.saga-author { font-size: 0.72rem; font-weight: 700; color: #1A2420; }
+.saga-title { font-size: 0.72rem; color: #5A6660; line-height: 1.35; }
+
+/* BIOGRAFIA AUTORE + ALTRI LIBRI */
+.autore-section { padding: 56px 24px 64px; }
+.autore-inner { max-width: 780px; margin: 0 auto; }
+
+.autore-top {
+  display: flex;
+  align-items: center;
+  gap: 44px;
+  margin-bottom: 44px;
+}
+
+.autore-foto img { /* Ritratto circolare autore */
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.autore-bio { max-width: 470px; }
+
+.autore-bio h2 { /* "Stieg Larsson" */
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.45rem;
+  line-height: 1.2;
+  color: #486255;
+  margin-bottom: 2px;
+}
+
+.autore-anni { /* "1954-2004" */
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: 0.92rem;
+  color: #2B332F;
+  margin-bottom: 12px;
+}
+
+.autore-bio p:last-child { /* Biografia */
+  font-family: 'General Sans', sans-serif;
+  font-weight: 400;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: #2B332F;
+}
+
+.altri-libri h3 { /* "Altri libri dell'autore:" */
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 16px;
+}
+
+.altri-libri-grid { display: flex; gap: 24px; }
+
+.altri-libri-grid img { /* Copertine altri libri autore */
+  width: 102px;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background-color: #EEF2F3;
+}

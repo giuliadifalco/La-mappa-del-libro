@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La mappa del libro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- INTESTAZIONE -->
+  <header class="header">
+    <div class="logo">La mappa del libro</div>
+    <nav class="menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="#generi">Generi</a>
+      <a href="uomini-che-odiano-le-donne.html">Saghe</a>
+    </nav>
+  </header>
+
+  <!-- BANNER VERDE CON LIBRO APERTO A DESTRA -->
+  <section class="hero-banner">
+    <div class="hero-banner-inner">
+      <div class="hero-text">
+        <h1>
+          Ogni storia ha un mondo.
+          <span class="hero-italic">Qual è il tuo?</span>
+        </h1>
+        <p>
+          Esplora i generi letterari, scopri nuovi autori
+          <br>
+          e lasciati guidare tra le pagine.
+        </p>
+      </div>
+
+      <div class="hero-image">
+        <img src="immagini/foto-libro-aperto.jpg" alt="Libro aperto">
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO CENTRATA + BOTTONE SCOPRI I GENERI -->
+  <section class="intro-section">
+    <div class="intro-inner">
+      <p>
+        Ogni libro è una porta verso un nuovo mondo, una storia da scoprire e un'emozione da vivere. Che tu sia alla
+        ricerca di una storia d'amore, di un mistero da risolvere o di un'avventura in mondi fantastici, qui troverai nuove
+        letture pronte a conquistarti.
+      </p>
+      <p>
+        Esplora i generi, lasciati ispirare e trova la prossima storia da aggiungere alla tua libreria.
+      </p>
+      <p class="intro-closing">
+        Perché ogni lettore ha una storia che sta aspettando di essere scoperta.
+      </p>
+      <a href="#generi" class="btn-generi">SCOPRI I GENERI</a>
+    </div>
+  </section>
+
+  <!-- GENERI (GRIGLIA 3X2 COME SU FIGMA) -->
+  <section id="generi" class="generi-section">
+    <div class="section-inner">
+      <div class="generi-grid">
+        <a href="giallo-thriller.html" class="genere-card">
+          <img src="immagini/giallo-thriller.jpg" alt="Thriller-Giallo">
+          <span>Thriller-Giallo</span>
+        </a>
+        <a href="fantasy.html" class="genere-card">
+          <img src="immagini/fantasy.jpg" alt="Fantasy">
+          <span>Fantasy</span>
+        </a>
+        <a href="#romance" class="genere-card">
+          <img src="immagini/romance.jpg" alt="Romance">
+          <span>Romance</span>
+        </a>
+        <a href="#classici" class="genere-card">
+          <img src="immagini/classici.jpg" alt="Classici">
+          <span>Classici</span>
+        </a>
+        <a href="#fantascienza" class="genere-card">
+          <img src="immagini/fantascienza.jpg" alt="Fantascienza">
+          <span>Fantascienza</span>
+        </a>
+        <a href="#narrativa" class="genere-card">
+          <img src="immagini/narrativa.jpg" alt="Narrativa">
+          <span>Narrativa</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- I TITOLI PIÙ FAMOSI DI SEMPRE -->
+  <section class="classici-panoramica">
+    <div class="section-inner">
+      <h3>I TITOLI PIÙ FAMOSI DI SEMPRE</h3>
+      <p class="subtitle">Storie immortali che continuano a emozionare lettori di ogni generazione.</p>
+        </a>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDA 1: IL PICCOLO PRINCIPE (SFONDO CHIARO) -->
+  <section class="scheda-libro scheda-chiara" id="piccolo-principe">
+    <div class="scheda-inner">
+      <div class="scheda-cover">
+        <img src="immagini/piccolo-principe.jpg" alt="Il piccolo principe">
+      </div>
+      <div class="scheda-testo">
+        <h4>Il piccolo principe</h4>
+        <p class="scheda-autore">di Antoine De Saint-Exupéry</p>
+        <blockquote>Perché leggere il piccolo principe?</blockquote>
+        <p>
+          Il piccolo principe è il libro perfetto per iniziare il proprio viaggio nel mondo della lettura. Attraverso una storia semplice e delicata, insegna a guardare il mondo con occhi diversi, ricordandoci l'importanza dell'amicizia, dell'amore e delle piccole cose che rendono speciale la vita. Una lettura breve, ma capace di lasciare un segno profondo.
+        </p>
+             <a href="piccolo-principe.html" class="btn-scopri">Scopri la storia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDA 2: 1984 (FASCIA VERDE SCURO) -->
+  <section class="scheda-libro scheda-scura" id="1984">
+    <div class="scheda-inner">
+      <div class="scheda-cover">
+        <img src="immagini/1984.jpg" alt="1984">
+      </div>
+      <div class="scheda-testo">
+        <h4>1984</h4>
+        <p class="scheda-autore">di George Orwell</p>
+        <blockquote>Perché leggere 1984?</blockquote>
+        <p>
+          1984 è un libro da leggere per riflettere sul potere, sulla libertà e sul controllo della società. Attraverso un mondo distopico inquietante, George Orwell ci mostra i pericoli di un regime che manipola le informazioni e condiziona il pensiero delle persone. Una lettura intensa e attuale, che invita a interrogarsi sul valore della verità e della libertà individuale.
+        </p>
+             <a href="1984.html" class="btn-scopri">Scopri la storia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDA 3: ORGOGLIO E PREGIUDIZIO (SFONDO CHIARO) -->
+  <section class="scheda-libro scheda-chiara" id="orgoglio-pregiudizio">
+    <div class="scheda-inner">
+      <div class="scheda-cover">
+        <img src="immagini/orgoglio-e-pregiudizio.jpg" alt="Orgoglio e pregiudizio">
+      </div>
+      <div class="scheda-testo">
+        <h4>Orgoglio e pregiudizio</h4>
+        <p class="scheda-autore">di Jane Austen</p>
+        <blockquote>Perché leggere orgoglio e pregiudizio?</blockquote>
+        <p>
+          Orgoglio e pregiudizio è un classico intramontabile che racconta l'amore, le convenzioni sociali e l'importanza di andare oltre le prime impressioni. Attraverso i personaggi di Elizabeth Bennet e Mr. Darcy, Jane Austen ci insegna che spesso l'orgoglio e i pregiudizi possono impedirci di conoscere davvero gli altri. Una storia romantica e brillante, capace di far riflettere ancora oggi.
+        </p>
+             <a href="il-signore-degli-anelli.html" class="btn-scopri">Scopri la storia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDA 4: IL SIGNORE DEGLI ANELLI (FASCIA VERDE SCURO) -->
+  <section class="scheda-libro scheda-scura" id="signore-degli-anelli">
+    <div class="scheda-inner">
+      <div class="scheda-cover">
+        <img src="immagini/signore-degli-anelli.jpg" alt="Il signore degli anelli">
+      </div>
+      <div class="scheda-testo">
+        <h4>Il signore degli anelli</h4>
+        <p class="scheda-autore">di J. R. R. Tolkien</p>
+        <blockquote>Perché leggere Il signore degli anelli?</blockquote>
+        <p>
+          Nella Il Signore degli Anelli è il libro ideale per chi ama immergersi in mondi fantastici e vivere avventure straordinarie. Attraverso un viaggio ricco di personaggi indimenticabili, J.R.R. Tolkien racconta il valore dell'amicizia, del coraggio e della perseveranza di fronte alle difficoltà. Una storia epica che dimostra come anche i più piccoli possano compiere grandi imprese.
+           </p>
+        <a href="il-signore-degli-anelli.html" class="btn-scopri">Scopri la storia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="logo">La mappa del libro</div>
+    <nav class="menu">
+      <a href="index.html" class="home">Home</a>
+      <a href="giallo-thriller.html">Generi</a>
+      <a href="saghe.html">Saghe</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
